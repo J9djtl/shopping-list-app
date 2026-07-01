@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --green-main: #2D6F4B;
+  --green-dark: #1E9355;
+  --green-light: #51C989;
+  --green-bg: #F4FAF6;
+  --green-border: #C8E6D4;
+  --green-soft: #E8F5EE;
+  --blue: #2B5063;
+  --blue-light: #549BC2;
+  --gold: #D0852B;
+  --text: #1A2E22;
+  --muted: #5A7A66;
+  --muted2: #8AADA0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--green-bg);
+  color: var(--text);
+}
